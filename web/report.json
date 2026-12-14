@@ -1,0 +1,722 @@
+{
+  "bestStep": 24000,
+  "validation": [
+    {
+      "steps": 0,
+      "rings": 1.35,
+      "points": 104.65
+    },
+    {
+      "steps": 3000,
+      "rings": 0,
+      "points": 0
+    },
+    {
+      "steps": 6000,
+      "rings": 4.8,
+      "points": 385.45
+    },
+    {
+      "steps": 9000,
+      "rings": 5.8,
+      "points": 417.45
+    },
+    {
+      "steps": 12000,
+      "rings": 9.55,
+      "points": 754.95
+    },
+    {
+      "steps": 15000,
+      "rings": 12,
+      "points": 1007.1
+    },
+    {
+      "steps": 18000,
+      "rings": 11.9,
+      "points": 1047.5
+    },
+    {
+      "steps": 21000,
+      "rings": 11.9,
+      "points": 1012.35
+    },
+    {
+      "steps": 24000,
+      "rings": 12,
+      "points": 1047.9
+    },
+    {
+      "steps": 27000,
+      "rings": 12,
+      "points": 999.65
+    },
+    {
+      "steps": 30000,
+      "rings": 11.95,
+      "points": 1018.7
+    },
+    {
+      "steps": 33000,
+      "rings": 11.9,
+      "points": 1022.45
+    },
+    {
+      "steps": 36000,
+      "rings": 11.95,
+      "points": 1032.35
+    }
+  ],
+  "initial": {
+    "rings": 1.59375,
+    "points": 124.765625,
+    "scores": [
+      {
+        "seed": 20000,
+        "hits": 4,
+        "points": 390
+      },
+      {
+        "seed": 20001,
+        "hits": 3,
+        "points": 208
+      },
+      {
+        "seed": 20002,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20003,
+        "hits": 4,
+        "points": 313
+      },
+      {
+        "seed": 20004,
+        "hits": 4,
+        "points": 292
+      },
+      {
+        "seed": 20005,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20006,
+        "hits": 5,
+        "points": 378
+      },
+      {
+        "seed": 20007,
+        "hits": 2,
+        "points": 172
+      },
+      {
+        "seed": 20008,
+        "hits": 3,
+        "points": 265
+      },
+      {
+        "seed": 20009,
+        "hits": 1,
+        "points": 83
+      },
+      {
+        "seed": 20010,
+        "hits": 2,
+        "points": 129
+      },
+      {
+        "seed": 20011,
+        "hits": 2,
+        "points": 157
+      },
+      {
+        "seed": 20012,
+        "hits": 4,
+        "points": 372
+      },
+      {
+        "seed": 20013,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20014,
+        "hits": 2,
+        "points": 129
+      },
+      {
+        "seed": 20015,
+        "hits": 2,
+        "points": 163
+      },
+      {
+        "seed": 20016,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20017,
+        "hits": 1,
+        "points": 60
+      },
+      {
+        "seed": 20018,
+        "hits": 1,
+        "points": 82
+      },
+      {
+        "seed": 20019,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20020,
+        "hits": 2,
+        "points": 185
+      },
+      {
+        "seed": 20021,
+        "hits": 2,
+        "points": 109
+      },
+      {
+        "seed": 20022,
+        "hits": 1,
+        "points": 85
+      },
+      {
+        "seed": 20023,
+        "hits": 3,
+        "points": 224
+      },
+      {
+        "seed": 20024,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20025,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20026,
+        "hits": 2,
+        "points": 157
+      },
+      {
+        "seed": 20027,
+        "hits": 1,
+        "points": 53
+      },
+      {
+        "seed": 20028,
+        "hits": 1,
+        "points": 92
+      },
+      {
+        "seed": 20029,
+        "hits": 1,
+        "points": 78
+      },
+      {
+        "seed": 20030,
+        "hits": 2,
+        "points": 126
+      },
+      {
+        "seed": 20031,
+        "hits": 2,
+        "points": 155
+      },
+      {
+        "seed": 20032,
+        "hits": 2,
+        "points": 138
+      },
+      {
+        "seed": 20033,
+        "hits": 2,
+        "points": 121
+      },
+      {
+        "seed": 20034,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20035,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20036,
+        "hits": 1,
+        "points": 73
+      },
+      {
+        "seed": 20037,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20038,
+        "hits": 1,
+        "points": 87
+      },
+      {
+        "seed": 20039,
+        "hits": 2,
+        "points": 183
+      },
+      {
+        "seed": 20040,
+        "hits": 4,
+        "points": 282
+      },
+      {
+        "seed": 20041,
+        "hits": 2,
+        "points": 131
+      },
+      {
+        "seed": 20042,
+        "hits": 2,
+        "points": 171
+      },
+      {
+        "seed": 20043,
+        "hits": 2,
+        "points": 153
+      },
+      {
+        "seed": 20044,
+        "hits": 2,
+        "points": 137
+      },
+      {
+        "seed": 20045,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20046,
+        "hits": 1,
+        "points": 82
+      },
+      {
+        "seed": 20047,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20048,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20049,
+        "hits": 1,
+        "points": 95
+      },
+      {
+        "seed": 20050,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20051,
+        "hits": 2,
+        "points": 175
+      },
+      {
+        "seed": 20052,
+        "hits": 4,
+        "points": 378
+      },
+      {
+        "seed": 20053,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20054,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20055,
+        "hits": 1,
+        "points": 75
+      },
+      {
+        "seed": 20056,
+        "hits": 2,
+        "points": 137
+      },
+      {
+        "seed": 20057,
+        "hits": 0,
+        "points": 0
+      },
+      {
+        "seed": 20058,
+        "hits": 3,
+        "points": 245
+      },
+      {
+        "seed": 20059,
+        "hits": 2,
+        "points": 142
+      },
+      {
+        "seed": 20060,
+        "hits": 4,
+        "points": 308
+      },
+      {
+        "seed": 20061,
+        "hits": 1,
+        "points": 94
+      },
+      {
+        "seed": 20062,
+        "hits": 1,
+        "points": 92
+      },
+      {
+        "seed": 20063,
+        "hits": 3,
+        "points": 229
+      }
+    ]
+  },
+  "heldOut": {
+    "rings": 11.96875,
+    "points": 1050.375,
+    "scores": [
+      {
+        "seed": 20000,
+        "hits": 11,
+        "points": 983
+      },
+      {
+        "seed": 20001,
+        "hits": 12,
+        "points": 1058
+      },
+      {
+        "seed": 20002,
+        "hits": 12,
+        "points": 973
+      },
+      {
+        "seed": 20003,
+        "hits": 12,
+        "points": 1021
+      },
+      {
+        "seed": 20004,
+        "hits": 12,
+        "points": 1092
+      },
+      {
+        "seed": 20005,
+        "hits": 12,
+        "points": 1053
+      },
+      {
+        "seed": 20006,
+        "hits": 12,
+        "points": 1072
+      },
+      {
+        "seed": 20007,
+        "hits": 12,
+        "points": 1046
+      },
+      {
+        "seed": 20008,
+        "hits": 11,
+        "points": 1010
+      },
+      {
+        "seed": 20009,
+        "hits": 12,
+        "points": 1020
+      },
+      {
+        "seed": 20010,
+        "hits": 12,
+        "points": 1066
+      },
+      {
+        "seed": 20011,
+        "hits": 12,
+        "points": 1062
+      },
+      {
+        "seed": 20012,
+        "hits": 12,
+        "points": 1056
+      },
+      {
+        "seed": 20013,
+        "hits": 12,
+        "points": 1050
+      },
+      {
+        "seed": 20014,
+        "hits": 12,
+        "points": 1032
+      },
+      {
+        "seed": 20015,
+        "hits": 12,
+        "points": 1021
+      },
+      {
+        "seed": 20016,
+        "hits": 12,
+        "points": 1060
+      },
+      {
+        "seed": 20017,
+        "hits": 12,
+        "points": 1043
+      },
+      {
+        "seed": 20018,
+        "hits": 12,
+        "points": 1008
+      },
+      {
+        "seed": 20019,
+        "hits": 12,
+        "points": 1113
+      },
+      {
+        "seed": 20020,
+        "hits": 12,
+        "points": 1099
+      },
+      {
+        "seed": 20021,
+        "hits": 12,
+        "points": 1075
+      },
+      {
+        "seed": 20022,
+        "hits": 12,
+        "points": 1113
+      },
+      {
+        "seed": 20023,
+        "hits": 12,
+        "points": 1062
+      },
+      {
+        "seed": 20024,
+        "hits": 12,
+        "points": 1052
+      },
+      {
+        "seed": 20025,
+        "hits": 12,
+        "points": 1053
+      },
+      {
+        "seed": 20026,
+        "hits": 12,
+        "points": 1021
+      },
+      {
+        "seed": 20027,
+        "hits": 12,
+        "points": 1079
+      },
+      {
+        "seed": 20028,
+        "hits": 12,
+        "points": 1027
+      },
+      {
+        "seed": 20029,
+        "hits": 12,
+        "points": 1045
+      },
+      {
+        "seed": 20030,
+        "hits": 12,
+        "points": 1074
+      },
+      {
+        "seed": 20031,
+        "hits": 12,
+        "points": 1055
+      },
+      {
+        "seed": 20032,
+        "hits": 12,
+        "points": 989
+      },
+      {
+        "seed": 20033,
+        "hits": 12,
+        "points": 1064
+      },
+      {
+        "seed": 20034,
+        "hits": 12,
+        "points": 1034
+      },
+      {
+        "seed": 20035,
+        "hits": 12,
+        "points": 1039
+      },
+      {
+        "seed": 20036,
+        "hits": 12,
+        "points": 1074
+      },
+      {
+        "seed": 20037,
+        "hits": 12,
+        "points": 1041
+      },
+      {
+        "seed": 20038,
+        "hits": 12,
+        "points": 1021
+      },
+      {
+        "seed": 20039,
+        "hits": 12,
+        "points": 974
+      },
+      {
+        "seed": 20040,
+        "hits": 12,
+        "points": 1040
+      },
+      {
+        "seed": 20041,
+        "hits": 12,
+        "points": 1089
+      },
+      {
+        "seed": 20042,
+        "hits": 12,
+        "points": 1049
+      },
+      {
+        "seed": 20043,
+        "hits": 12,
+        "points": 1079
+      },
+      {
+        "seed": 20044,
+        "hits": 12,
+        "points": 995
+      },
+      {
+        "seed": 20045,
+        "hits": 12,
+        "points": 1020
+      },
+      {
+        "seed": 20046,
+        "hits": 12,
+        "points": 1088
+      },
+      {
+        "seed": 20047,
+        "hits": 12,
+        "points": 1058
+      },
+      {
+        "seed": 20048,
+        "hits": 12,
+        "points": 1086
+      },
+      {
+        "seed": 20049,
+        "hits": 12,
+        "points": 1098
+      },
+      {
+        "seed": 20050,
+        "hits": 12,
+        "points": 1031
+      },
+      {
+        "seed": 20051,
+        "hits": 12,
+        "points": 1095
+      },
+      {
+        "seed": 20052,
+        "hits": 12,
+        "points": 1090
+      },
+      {
+        "seed": 20053,
+        "hits": 12,
+        "points": 1053
+      },
+      {
+        "seed": 20054,
+        "hits": 12,
+        "points": 1005
+      },
+      {
+        "seed": 20055,
+        "hits": 12,
+        "points": 1112
+      },
+      {
+        "seed": 20056,
+        "hits": 12,
+        "points": 1094
+      },
+      {
+        "seed": 20057,
+        "hits": 12,
+        "points": 1007
+      },
+      {
+        "seed": 20058,
+        "hits": 12,
+        "points": 1019
+      },
+      {
+        "seed": 20059,
+        "hits": 12,
+        "points": 1027
+      },
+      {
+        "seed": 20060,
+        "hits": 12,
+        "points": 1039
+      },
+      {
+        "seed": 20061,
+        "hits": 12,
+        "points": 1020
+      },
+      {
+        "seed": 20062,
+        "hits": 12,
+        "points": 1090
+      },
+      {
+        "seed": 20063,
+        "hits": 12,
+        "points": 1110
+      }
+    ]
+  }
+}

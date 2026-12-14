@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Updraft · Race a neural network</title>
+  <meta name="description" content="Fly a glider against a convolutional Double DQN, inspect its decisions and train a new pilot in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%23ff915a' d='M1 3 29 10 4 26 10 13Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./game.mjs"></script>
+</head>
+<body>
+<header>
+  <a class="mark" href="./" aria-label="Updraft home"><svg viewBox="0 0 48 36" aria-hidden="true"><path fill="#ffd5ac" d="M0 1 47 10 16 16Z"/><path fill="#ff945b" d="M4 33 16 16 47 10Z"/><path fill="#ce593a" d="m4 33 7-16 5-1Z"/></svg>Updraft</a>
+  <nav><a href="#lab">Pilot lab</a><a href="https://github.com/danieldemissietadesse/updraft-cnn">Source ↗</a></nav>
+</header>
+<main>
+  <section aria-label="Alpine flight">
+    <div class="heading">
+      <div><p class="eyebrow" id="courseLabel">ALPINE CIRCUIT &nbsp; / &nbsp; 01</p>
+      <h1>Race a neural network.</h1></div>
+      <p class="tip">Tap to lift. Release to glide. <br>Fly through the center for up to 100 points.</p>
+    </div>
+    <div class="stage">
+      <canvas id="sky" aria-label="Tap or press Space to lift your orange glider through twelve glowing rings. The cyan glider is a trained neural network." tabindex="0"></canvas>
+      <div class="scores">
+        <span id="yourScore"><b class="you">YOU</b><strong id="humanPoints">000</strong></span>
+        <span class="meter"><b>RINGS</b><strong id="rings">00 / 12</strong></span>
+        <span><b class="cnn">CNN</b><strong id="botPoints">000</strong></span>
+      </div>
+      <div class="notice" id="notice" hidden><h2 id="result"></h2><p id="summary"></p></div>
+      <p class="hint" id="hint">Tap the sky or press <kbd>Space</kbd> to start</p>
+    </div>
+    <div class="controls">
+      <button class="primary" id="race" disabled>Start race</button>
+      <button id="watch" disabled>Watch CNN</button>
+      <button id="new" disabled>New course</button>
+      <span id="pilotTag">Loading pilot…</span>
+    </div>
+    <p class="sr" id="status" role="status"></p>
+  </section>
+  <section class="lab" id="lab">
+    <div class="heading"><div><p class="eyebrow">CONVOLUTIONAL DOUBLE DQN</p><h2>Inside the pilot</h2></div>
+      <button id="trainOpen" aria-expanded="false" aria-controls="trainer" disabled>Train your own +</button>
+    </div>
+    <div id="trainer" hidden>
+      <div>
+        <h3>Train a fresh pilot</h3>
+        <p>Start from random weights in a local worker. Pause at any time to try the latest weights. Reloading clears your run.</p>
+      </div>
+      <div>
+        <div class="actions"><button id="toggleTraining">Start training</button><button id="resetTraining">Reset</button></div>
+        <progress id="progress" max="36000" value="0" aria-label="Training steps"></progress>
+        <p id="trainingStats">0 of 36,000 steps</p>
+      </div>
+      <div>
+        <button id="useLocal" disabled>Fly local pilot</button>
+        <button id="restore" hidden>Restore benchmark</button>
+        <p id="trainingHint">Train for 320 steps to unlock the first update.</p>
+      </div>
+    </div>
+    <div class="telemetry">
+      <div class="sensors">
+        <p class="micro">RING MAP</p><canvas id="grid" width="60" height="100" aria-label="Ten-row, six-column ring map"></canvas>
+      </div>
+      <div class="features">
+        <p class="micro">6 LEARNED FILTERS</p><canvas id="filters" width="340" height="100" aria-label="Six convolution activation maps"></canvas>
+      </div>
+      <div class="decisions">
+        <p class="micro">ACTION VALUES <span id="action">Coast</span></p>
+        <div class="q"><span>Coast</span><meter id="q0" min="0" max="1" value="0"></meter><output id="v0"></output></div>
+        <div class="q"><span>Lift</span><meter id="q1" min="0" max="1" value="0"></meter><output id="v1"></output></div>
+        <p>The higher Q-value wins. Bars use a shared scale.</p>
+      </div>
+    </div>
+    <div class="explain">
+      <div>
+        <h3>What the network sees</h3>
+        <p>The glider has no view of the scenery. It reads a grid of upcoming ring openings, plus altitude, vertical speed, distance and offset. Every 100 ms it compares the predicted reward for lifting with the reward for coasting.</p>
+      </div>
+      <div>
+        <h3>64 unseen courses</h3>
+        <p id="resultText"></p>
+        <a href="./report.json">Inspect the recorded runs ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><span>Updraft · Daniel Demissie</span><a href="https://danieldemissie.com/">Portfolio ↗</a></footer>
+<noscript>Please enable JavaScript to run the pilot.</noscript>
+</body>
+</html>

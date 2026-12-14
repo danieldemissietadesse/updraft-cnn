@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "strict": true, "target": "ES2022", "module": "ES2022",
+    "rootDir": "src", "outDir": "web", "skipLibCheck": true
+  },
+  "include": ["src/dqn.ts"]
+}
